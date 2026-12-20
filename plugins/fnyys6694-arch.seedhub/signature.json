@@ -19,12 +19,12 @@
  },
  "payload": {
   "plugin_id": "fnyys6694-arch.seedhub",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "files": {
-   "README.md": "7cdea66230a937d86046add30ddca6c92f8215d4fbf2547ab11bc491be5fa119",
-   "encrypted.json": "e92021fb9cea0a1183bf05b4e31b349aa1d0c199add54ab2b97c2f0bfca46f8e",
-   "manifest.json": "ebe00b79a85fec44fb1d6570f9b8e3ce73bc8097d9a1fc4ef1e805b7a8afe2fb"
+   "README.md": "437eaa54e3445210ab836f9eb1cb8e7c069e0274742c0106ac3f9df1d5c07cd0",
+   "encrypted.json": "f4746304678426d07289b2e425e7bb6c7c28918fb2c6b1ff98b73ba9ef0bc29c",
+   "manifest.json": "481525bf499ac8d7b8a89895de430adc1d5705169543aaf9e0f10998f6c8dc96"
   }
  },
- "signature": "WU5ERhoVtc61M7/JIBJDG7vHVza7AiuqP6xUc4/QUaMnrQmTzqxPps7fJ1kPAwlzmDZ+ePrxi0XS9pnMzdkiDQ=="
+ "signature": "dagsIZ/U9xrmYpay/dkLHi310MCuGa/K+GbfjZG9Aukm3IyIQWiADObJtKpDoysvxp6glbKXdP9GmXyq42YFBw=="
 }

@@ -2,7 +2,7 @@
   "api": 1,
   "id": "fnyys6694-arch.seedhub",
   "name": "SeedHub",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "author": "fnyys",
   "description": "经你部署的 FlareSolverr 打开 SeedHub，搜索磁力资源（交给支持离线下载的网盘或 BT 下载器）。",
   "min_mv_version": "3.13.0",
@@ -43,7 +43,7 @@
       "max": 3,
       "step": 1,
       "unit": "条",
-      "default": "3",
+      "default": "2",
       "help": "每条磁力都要经 FlareSolverr 打开一次中间页，只解析前几条"
     },
     {
@@ -51,11 +51,11 @@
       "label": "单页最长等待",
       "type": "number",
       "min": 10,
-      "max": 60,
+      "max": 120,
       "step": 5,
       "unit": "秒",
       "default": "40",
-      "help": "FlareSolverr 过一次验证的最长时间"
+      "help": "每页最多等待 10 到 120 秒，多页共用插件的单次执行时限"
     }
   ],
   "settings": {
